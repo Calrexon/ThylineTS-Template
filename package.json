@@ -1,0 +1,28 @@
+{
+  "name": "thyline-bot-template",
+  "version": "1.0.0",
+  "description": "Discord bot template using Sapphire framework with prefix, slash, and hybrid commands",
+  "type": "module",
+  "author": "Natan Nobel (https://reincal.is-a.dev)",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "bunx @biomejs/biome check ."
+  },
+  "dependencies": {
+    "@sapphire/decorators": "^6.2.0",
+    "@sapphire/framework": "^5.5.0",
+    "@sapphire/plugin-logger": "^4.1.0",
+    "@sapphire/utilities": "^3.18.2",
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
